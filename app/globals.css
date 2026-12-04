@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --background: #050505;
+    --background-secondary: #0B0B0B;
+    --brand-orange: #FF7A00;
+    --brand-gold: #FFC107;
+    --brand-white: #FFFFFF;
+
+    --foreground: #FFFFFF;
+    --card: #0B0B0B;
+    --card-foreground: #FFFFFF;
+    --popover: #0B0B0B;
+    --popover-foreground: #FFFFFF;
+
+    --primary: #FF7A00;
+    --primary-foreground: #050505;
+    --secondary: #FFC107;
+    --secondary-foreground: #050505;
+
+    --muted: rgba(255, 255, 255, 0.15);
+    --muted-foreground: rgba(255, 255, 255, 0.6);
+    --accent: #FF7A00;
+    --accent-foreground: #FFFFFF;
+
+    --border: rgba(255, 255, 255, 0.1);
+    --input: rgba(255, 255, 255, 0.1);
+    --ring: #FF7A00;
+  }
+
+  body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--background);
+    color: var(--foreground);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Remove default focus ring color */
+  *:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px hsl(var(--ring));
+  }
+
+  button,
+  [type="button"],
+  [type="submit"] {
+    -webkit-appearance: none;
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  }
+}
+
+/* Animations */
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes flame-flicker {
+
+  0%,
+  100% {
+    opacity: 0.9;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-flicker {
+  animation: flame-flicker 1.5s infinite ease-in-out;
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-gradient {
+  background-size: 200% auto;
+  animation: gradient 3s ease infinite;
+}
+
+@layer base {
+
+  a,
+  .link {
+    @apply outline-none ring-0 shadow-none;
+  }
+
+  a:focus,
+  a:active,
+  a:focus-visible {
+    @apply outline-none ring-0 shadow-none;
+  }
+}
+
+/* Custom Premium Cyberpunk Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.01);
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #ff5a00, #ffe808);
+  border-radius: 9999px;
+  box-shadow: 0 0 8px rgba(255, 90, 0, 0.4);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #ff7e00, #fff200);
+}
