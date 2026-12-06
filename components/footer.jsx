@@ -75,12 +75,12 @@ export default function Footer() {
                 className="mr-1 filter drop-shadow-[0_0_15px_rgba(255,122,0,0.3)]"
               />
               <h3 className="text-2xl font-black tracking-wider text-white uppercase">
-                THE SPORTIFY
+                SPORTIFY
               </h3>
             </div>
 
             <p className="text-gray-400 text-sm leading-relaxed max-w-sm font-medium">
-              IIT Madras BS Degree Sports Society — spreading the flame of sports, fostering a community of athletes, and celebrating competition.
+              IIT Madras BS Degree Sports Society - spreading the flames of sports, fostering a community of athletes, and celebrating competition.
             </p>
 
             {/* Social Coordinates */}
@@ -114,19 +114,19 @@ export default function Footer() {
             <div className="flex flex-col gap-3.5 w-full md:items-end">
               <div className="flex flex-wrap gap-2.5 justify-start md:justify-end">
                 <a
-                  href="tel:+918764892588"
+                  href="tel:+919878449480"
                   className="inline-flex items-center bg-white/5 hover:bg-[#FF7A00]/10 border border-white/5 hover:border-[#FF7A00]/30 text-gray-300 hover:text-white px-3.5 py-2 rounded-xl transition-all duration-300 text-xs font-bold"
                 >
                   <Phone className="h-3.5 w-3.5 mr-2 text-[#FF7A00]" />
-                  +91 8764892588
+                  +91 9878449480
                 </a>
 
                 <a
-                  href="tel:+919761281928"
+                  href="tel:+919877336926"
                   className="inline-flex items-center bg-white/5 hover:bg-[#FF7A00]/10 border border-white/5 hover:border-[#FF7A00]/30 text-gray-300 hover:text-white px-3.5 py-2 rounded-xl transition-all duration-300 text-xs font-bold"
                 >
                   <Phone className="h-3.5 w-3.5 mr-2 text-[#FF7A00]" />
-                  +91 9761281928
+                  +91 9877336926
                 </a>
               </div>
 
@@ -146,7 +146,7 @@ export default function Footer() {
         <div className="pt-8 text-xs text-gray-500 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="font-medium">
             © {currentYear}{" "}
-            <span className="text-white font-extrabold">THE SPORTIFY</span>. All
+            <span className="text-white font-extrabold">SPORTIFY</span>. All
             rights reserved.
           </p>
           <div className="flex gap-4">
